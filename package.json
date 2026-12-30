@@ -1,0 +1,1 @@
+{"name":"home-app","private":true,"scripts":{"test":"firebase emulators:exec --only auth,firestore,hosting --project demo-home \"node test/run.js\""},"devDependencies":{"@fontsource/figtree":"^6.0.0","@fontsource/gabarito":"^6.0.0","firebase":"^11.10.0","firebase-tools":"^13.35.1"}}
